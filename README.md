@@ -143,36 +143,12 @@ print(f"Currently working on: {me.get_current_projects()['main']}")
 
 ---
 
-## 📈 Contribuições & Atividade
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=Brnuclear123&theme=radical&hide_border=true&bg_color=0D1117" alt="WakaTime Stats"/>
-</div>
-
 ### 🔥 Streak Atual
 - 🎯 **Dias consecutivos codando:** Mantendo consistência diária
 - 📊 **Commits este mês:** Focado em projetos de IA
 - 🚀 **Repositórios ativos:** Desenvolvendo soluções inovadoras
 
 ---
-
-## 🎓 Certificações & Aprendizado
-
-```mermaid
-graph LR
-    A[Data Science] --> B[Machine Learning]
-    B --> C[Deep Learning]
-    C --> D[MLOps]
-    D --> E[Cloud Architecture]
-    E --> F[AI Solutions]
-    
-    style A fill:#ff6b6b
-    style B fill:#4ecdc4
-    style C fill:#45b7d1
-    style D fill:#96ceb4
-    style E fill:#ffeaa7
-    style F fill:#dda0dd
-```
 
 ### 📚 Atualmente Estudando
 - 🧠 **Advanced Machine Learning** - Algoritmos de última geração
